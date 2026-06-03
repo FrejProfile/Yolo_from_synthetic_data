@@ -1,0 +1,6 @@
+path: .
+train: ./train_finetune.txt
+val: ./val_finetune.txt
+nc: 1
+names:
+- taburat

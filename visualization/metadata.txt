@@ -1,0 +1,1 @@
+{"name": "DataVisualizationWriter", "version": "0.1.0", "replicator_global_seed:": 1054644526}
